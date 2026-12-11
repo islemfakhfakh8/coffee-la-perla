@@ -1,0 +1,84 @@
+/* Tokens primitifs et sémantiques. Le thème ne modifie que les tokens sémantiques. */
+@layer tokens {
+  :root {
+    color-scheme: light;
+    --navy-950: #101f32;
+    --navy-900: #172b43;
+    --navy-800: #243d59;
+    --cream-50: #fffdf8;
+    --cream-100: #f7f1e5;
+    --cream-200: #eadfc9;
+    --gold-300: #d8bd7a;
+    --gold-500: #9a742b;
+    --ink-900: #182435;
+    --ink-700: #344458;
+    --white: #ffffff;
+    --space-1: .35rem;
+    --space-2: .65rem;
+    --space-3: 1rem;
+    --space-4: 1.5rem;
+    --space-5: 2rem;
+    --space-6: 3rem;
+    --space-7: 4.5rem;
+    --radius-sm: .5rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.5rem;
+    --radius-pill: 999px;
+    --shadow-soft: 0 12px 35px rgb(16 31 50 / 9%);
+    --shadow-card: 0 8px 24px rgb(16 31 50 / 8%);
+    --duration: 180ms;
+    --content-width: 1160px;
+    --font-body: "Trebuchet MS", Arial, sans-serif;
+    --font-display: Georgia, "Times New Roman", serif;
+
+    --color-bg: var(--cream-50);
+    --color-text: var(--ink-900);
+    --color-muted: #536174;
+    --color-surface: var(--cream-100);
+    --color-surface-strong: var(--white);
+    --color-accent: var(--navy-900);
+    --color-accent-hover: var(--navy-800);
+    --color-accent-text: var(--white);
+    --color-gold: #75551b;
+    --color-border: #d9d1c3;
+    --color-header: rgb(255 253 248 / 94%);
+    --color-success: #17613d;
+    --color-error: #a12626;
+  }
+
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --color-bg: #101d2d;
+    --color-text: #f8f0df;
+    --color-muted: #c1cbd6;
+    --color-surface: #1a2b40;
+    --color-surface-strong: #20364f;
+    --color-accent: #d8bd7a;
+    --color-accent-hover: #ead39a;
+    --color-accent-text: #172638;
+    --color-gold: #ead39a;
+    --color-border: #45576a;
+    --color-header: rgb(16 29 45 / 94%);
+    --color-success: #8cddb1;
+    --color-error: #ffaaa4;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --color-bg: #101d2d;
+      --color-text: #f8f0df;
+      --color-muted: #c1cbd6;
+      --color-surface: #1a2b40;
+      --color-surface-strong: #20364f;
+      --color-accent: #d8bd7a;
+      --color-accent-hover: #ead39a;
+      --color-accent-text: #172638;
+      --color-gold: #ead39a;
+      --color-border: #45576a;
+      --color-header: rgb(16 29 45 / 94%);
+      --color-success: #8cddb1;
+      --color-error: #ffaaa4;
+    }
+  }
+}

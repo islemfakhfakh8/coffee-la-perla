@@ -1,0 +1,160 @@
+[
+  {
+    "id": "espresso",
+    "nom": "Espresso La Perla",
+    "categorie": "Café",
+    "prix": 4.5,
+    "description": "Un espresso intense, court et généreusement aromatique.",
+    "ingredients": [
+      "Café arabica"
+    ],
+    "allergenes": [],
+    "image": "☕"
+  },
+  {
+    "id": "cappuccino",
+    "nom": "Cappuccino",
+    "categorie": "Café",
+    "prix": 7.5,
+    "description": "Espresso, lait chaud et mousse légère, saupoudrés de cacao.",
+    "ingredients": [
+      "Café",
+      "Lait",
+      "Cacao"
+    ],
+    "allergenes": [
+      "Lait"
+    ],
+    "image": "☕"
+  },
+  {
+    "id": "the-menthe",
+    "nom": "Thé à la menthe",
+    "categorie": "Boisson",
+    "prix": 5.0,
+    "description": "Thé vert parfumé à la menthe fraîche, servi à la tunisienne.",
+    "ingredients": [
+      "Thé vert",
+      "Menthe",
+      "Sucre"
+    ],
+    "allergenes": [],
+    "image": "🍵"
+  },
+  {
+    "id": "citronnade",
+    "nom": "Citronnade maison",
+    "categorie": "Boisson",
+    "prix": 6.5,
+    "description": "Citron pressé et frais, préparé chaque jour.",
+    "ingredients": [
+      "Citron",
+      "Eau",
+      "Sucre"
+    ],
+    "allergenes": [],
+    "image": "🍋"
+  },
+  {
+    "id": "croissant",
+    "nom": "Croissant pur beurre",
+    "categorie": "Pâtisserie",
+    "prix": 4.0,
+    "description": "Feuilletage doré et croustillant, au bon goût de beurre.",
+    "ingredients": [
+      "Farine",
+      "Beurre",
+      "Œuf"
+    ],
+    "allergenes": [
+      "Gluten",
+      "Lait",
+      "Œuf"
+    ],
+    "image": "🥐"
+  },
+  {
+    "id": "cheesecake",
+    "nom": "Cheesecake maison",
+    "categorie": "Pâtisserie",
+    "prix": 9.0,
+    "description": "Une part onctueuse sur une base biscuitée croustillante.",
+    "ingredients": [
+      "Fromage frais",
+      "Biscuit",
+      "Crème"
+    ],
+    "allergenes": [
+      "Gluten",
+      "Lait"
+    ],
+    "image": "🍰"
+  },
+  {
+    "id": "brik",
+    "nom": "Brik à l'œuf",
+    "categorie": "Salé",
+    "prix": 8.5,
+    "description": "Feuille croustillante garnie de thon, persil et œuf.",
+    "ingredients": [
+      "Feuille malsouka",
+      "Thon",
+      "Œuf",
+      "Persil"
+    ],
+    "allergenes": [
+      "Gluten",
+      "Poisson",
+      "Œuf"
+    ],
+    "image": "🥟"
+  },
+  {
+    "id": "toast",
+    "nom": "Toast méditerranéen",
+    "categorie": "Salé",
+    "prix": 11.0,
+    "description": "Pain grillé, tomates, fromage frais et huile d'olive.",
+    "ingredients": [
+      "Pain",
+      "Tomate",
+      "Fromage frais",
+      "Huile d'olive"
+    ],
+    "allergenes": [
+      "Gluten",
+      "Lait"
+    ],
+    "image": "🥪"
+  },
+  {
+    "id": "salade",
+    "nom": "Salade fraîcheur",
+    "categorie": "Salé",
+    "prix": 12.5,
+    "description": "Salade de saison, légumes croquants et vinaigrette maison.",
+    "ingredients": [
+      "Laitue",
+      "Concombre",
+      "Tomate",
+      "Huile d'olive"
+    ],
+    "allergenes": [],
+    "image": "🥗"
+  },
+  {
+    "id": "chocolat-chaud",
+    "nom": "Chocolat chaud",
+    "categorie": "Boisson",
+    "prix": 7.0,
+    "description": "Chocolat généreux et lait onctueux, servi bien chaud.",
+    "ingredients": [
+      "Chocolat",
+      "Lait"
+    ],
+    "allergenes": [
+      "Lait"
+    ],
+    "image": "🍫"
+  }
+]
