@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consultez le menu du Café La Perla : cafés, boissons, pâtisseries et plats salés.">
+  <meta name="theme-color" content="#172b43">
+  <title>Menu – Café La Perla</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="Café La Perla, accueil"><span class="brand__mark" aria-hidden="true">LP</span><span>Café La Perla</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation-principale"><span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span></button>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-list" id="navigation-principale">
+        <li><a class="nav-link" href="index.html">Accueil</a></li>
+        <li><a class="nav-link" href="menu.html" aria-current="page">Menu</a></li>
+        <li><a class="nav-link" href="a-propos.html">À propos</a></li>
+        <li><a class="nav-link" href="reservation.html">Réservation</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions"><button class="theme-toggle" type="button" aria-pressed="false" aria-label="Activer le thème sombre" title="Changer de thème">◐</button></div>
+  </div>
+</header>
+  <main id="contenu">
+    
+    <section class="page-intro"><div class="container"><p class="eyebrow">Fait avec soin</p><h1>Notre menu</h1><p>Des boissons réconfortantes, des douceurs et des petites assiettes inspirées de nos envies méditerranéennes.</p></div></section>
+<section class="section"><div class="container">
+  <div class="filter-bar" role="group" aria-label="Filtrer le menu">
+    <button class="filter-button" type="button" data-filter="Tout" aria-pressed="true">Tout</button>
+    <button class="filter-button" type="button" data-filter="Café" aria-pressed="false">Café</button>
+    <button class="filter-button" type="button" data-filter="Boisson" aria-pressed="false">Boissons</button>
+    <button class="filter-button" type="button" data-filter="Pâtisserie" aria-pressed="false">Pâtisseries</button>
+    <button class="filter-button" type="button" data-filter="Salé" aria-pressed="false">Salé</button>
+  </div>
+  <p class="visually-hidden" id="menu-status" aria-live="polite">8 plats affichés.</p>
+  <div class="grid grid--3" id="menu-grid"><article class="card menu-card" data-category="Café">
+      <div class="card__visual" aria-hidden="true">☕</div>
+      <div class="card__body"><div class="card__meta"><span class="badge">Café</span><span class="card__price">4.5 DT</span></div>
+        <h2>Espresso La Perla</h2><p>Un espresso intense, court et généreusement aromatique.</p><a class="button button--outline button--small" href="plat.html?id=espresso">Voir le détail</a></div></article><article class="card menu-card" data-category="Café">
+      <div class="card__visual" aria-hidden="true">☕</div>
+      <div class="card__body"><div class="card__meta"><span class="badge">Café</span><span class="card__price">7.5 DT</span></div>
+        <h2>Cappuccino</h2><p>Espresso, lait chaud et mousse légère, saupoudrés de cacao.</p><a class="button button--outline button--small" href="plat.html?id=cappuccino">Voir le détail</a></div></article><article class="card menu-card" data-category="Boisson">
+      <div class="card__visual" aria-hidden="true">🍵</div>
+      <div class="card__body"><div class="card__meta"><span class="badge">Boisson</span><span class="card__price">5.0 DT</span></div>
+        <h2>Thé à la menthe</h2><p>Thé vert parfumé à la menthe fraîche, servi à la tunisienne.</p><a class="button button--outline button--small" href="plat.html?id=the-menthe">Voir le détail</a></div></article><article class="card menu-card" data-category="Boisson">
+      <div class="card__visual" aria-hidden="true">🍋</div>
+      <div class="card__body"><div class="card__meta"><span class="badge">Boisson</span><span class="card__price">6.5 DT</span></div>
+        <h2>Citronnade maison</h2><p>Citron pressé et frais, préparé chaque jour.</p><a class="button button--outline button--small" href="plat.html?id=citronnade">Voir le détail</a></div></article><article class="card menu-card" data-category="Pâtisserie">
+      <div class="card__visual" aria-hidden="true">🥐</div>
+      <div class="card__body"><div class="card__meta"><span class="badge">Pâtisserie</span><span class="card__price">4.0 DT</span></div>
+        <h2>Croissant pur beurre</h2><p>Feuilletage doré et croustillant, au bon goût de beurre.</p><a class="button button--outline button--small" href="plat.html?id=croissant">Voir le détail</a></div></article><article class="card menu-card" data-category="Pâtisserie">
+      <div class="card__visual" aria-hidden="true">🍰</div>
+      <div class="card__body"><div class="card__meta"><span class="badge">Pâtisserie</span><span class="card__price">9.0 DT</span></div>
+        <h2>Cheesecake maison</h2><p>Une part onctueuse sur une base biscuitée croustillante.</p><a class="button button--outline button--small" href="plat.html?id=cheesecake">Voir le détail</a></div></article><article class="card menu-card" data-category="Salé">
+      <div class="card__visual" aria-hidden="true">🥟</div>
+      <div class="card__body"><div class="card__meta"><span class="badge">Salé</span><span class="card__price">8.5 DT</span></div>
+        <h2>Brik à l'œuf</h2><p>Feuille croustillante garnie de thon, persil et œuf.</p><a class="button button--outline button--small" href="plat.html?id=brik">Voir le détail</a></div></article><article class="card menu-card" data-category="Salé">
+      <div class="card__visual" aria-hidden="true">🥪</div>
+      <div class="card__body"><div class="card__meta"><span class="badge">Salé</span><span class="card__price">11.0 DT</span></div>
+        <h2>Toast méditerranéen</h2><p>Pain grillé, tomates, fromage frais et huile d'olive.</p><a class="button button--outline button--small" href="plat.html?id=toast">Voir le détail</a></div></article></div>
+</div></section>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><p class="footer-title">Café La Perla</p><p>Une pause chaleureuse au cœur de Tunis. Café de qualité, saveurs locales et moments à partager.</p></div>
+      <div><p class="footer-title">Navigation</p><ul class="footer-links"><li><a href="menu.html">Notre menu</a></li><li><a href="a-propos.html">Notre histoire</a></li><li><a href="reservation.html">Réserver une table</a></li></ul></div>
+      <div><p class="footer-title">Nous trouver</p><p>Avenue Habib Bourguiba<br>Tunis, Tunisie</p><p class="mt-1">Tous les jours · 08h00–22h00</p></div>
+    </div>
+    <div class="footer-bottom">© <span data-year>2026</span> Café La Perla · Site pédagogique fictif.</div>
+  </div>
+</footer>
+</body>
+</html>

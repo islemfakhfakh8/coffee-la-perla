@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demandez une réservation au Café La Perla à Tunis.">
+  <meta name="theme-color" content="#172b43">
+  <title>Réservation – Café La Perla</title>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html" aria-label="Café La Perla, accueil"><span class="brand__mark" aria-hidden="true">LP</span><span>Café La Perla</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation-principale"><span class="visually-hidden">Ouvrir le menu</span><span aria-hidden="true">☰</span></button>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-list" id="navigation-principale">
+        <li><a class="nav-link" href="index.html">Accueil</a></li>
+        <li><a class="nav-link" href="menu.html">Menu</a></li>
+        <li><a class="nav-link" href="a-propos.html">À propos</a></li>
+        <li><a class="nav-link" href="reservation.html" aria-current="page">Réservation</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions"><button class="theme-toggle" type="button" aria-pressed="false" aria-label="Activer le thème sombre" title="Changer de thème">◐</button></div>
+  </div>
+</header>
+  <main id="contenu">
+    
+    <section class="page-intro"><div class="container"><p class="eyebrow">Votre moment à La Perla</p><h1>Réserver une table</h1><p>Indiquez-nous vos préférences. Notre formulaire présente une demande de réservation (démo pédagogique, sans envoi vers un serveur).</p></div></section>
+<section class="section"><div class="container split">
+  <div class="stack"><p class="eyebrow">Nous serons ravis de vous accueillir</p><h2>Un moment qui vous ressemble.</h2><p class="muted">Les réservations sont proposées tous les jours de 08h00 à 22h00. Pour une demande spéciale, précisez vos informations dans le message.</p><div class="notice"><strong>Adresse</strong><br>Avenue Habib Bourguiba, Tunis<br><strong>Horaires</strong><br>Tous les jours · 08h00–22h00</div></div>
+  <form class="form" id="reservation-form" novalidate>
+    <div class="form-grid">
+      <div class="form-field"><label for="nom">Nom complet *</label><input id="nom" name="nom" type="text" autocomplete="name" required minlength="2" aria-describedby="nom-error"><span class="form-error" id="nom-error"></span></div>
+      <div class="form-field"><label for="email">Adresse e-mail *</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span class="form-error" id="email-error"></span></div>
+      <div class="form-field"><label for="telephone">Téléphone *</label><input id="telephone" name="telephone" type="tel" autocomplete="tel" required pattern="[+0-9 ()-]{8,20}" aria-describedby="telephone-error"><span class="form-error" id="telephone-error"></span></div>
+      <div class="form-field"><label for="personnes">Nombre de personnes *</label><select id="personnes" name="personnes" required aria-describedby="personnes-error"><option value="">Choisir…</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select><span class="form-error" id="personnes-error"></span></div>
+      <div class="form-field"><label for="date">Date souhaitée *</label><input id="date" name="date" type="date" required aria-describedby="date-error"><span class="form-error" id="date-error"></span></div>
+      <div class="form-field"><label for="heure">Heure souhaitée *</label><select id="heure" name="heure" required aria-describedby="heure-error"><option value="">Choisir…</option><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option><option>21:00</option></select><span class="form-error" id="heure-error"></span></div>
+      <div class="form-field form-field--full"><label for="message">Message (facultatif)</label><textarea id="message" name="message" rows="4" placeholder="Une demande particulière ?"></textarea></div>
+    </div>
+    <p class="field-hint">* Champs obligatoires. Vos données ne sont pas envoyées : cette démonstration fonctionne uniquement dans le navigateur.</p>
+    <div id="form-summary" class="form-status" role="status" aria-live="polite" hidden></div>
+    <button class="button" type="submit">Envoyer la demande</button>
+  </form>
+</div></section>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><p class="footer-title">Café La Perla</p><p>Une pause chaleureuse au cœur de Tunis. Café de qualité, saveurs locales et moments à partager.</p></div>
+      <div><p class="footer-title">Navigation</p><ul class="footer-links"><li><a href="menu.html">Notre menu</a></li><li><a href="a-propos.html">Notre histoire</a></li><li><a href="reservation.html">Réserver une table</a></li></ul></div>
+      <div><p class="footer-title">Nous trouver</p><p>Avenue Habib Bourguiba<br>Tunis, Tunisie</p><p class="mt-1">Tous les jours · 08h00–22h00</p></div>
+    </div>
+    <div class="footer-bottom">© <span data-year>2026</span> Café La Perla · Site pédagogique fictif.</div>
+  </div>
+</footer>
+</body>
+</html>
