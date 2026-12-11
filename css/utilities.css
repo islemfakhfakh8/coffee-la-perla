@@ -1,0 +1,12 @@
+/* Petites classes utilitaires. */
+@layer utilities {
+  .mt-1 { margin-top: .5rem; }
+  .mt-2 { margin-top: 1rem; }
+  .mt-3 { margin-top: 1.5rem; }
+  .mb-2 { margin-bottom: 1rem; }
+  .muted { color: var(--color-muted); }
+  .gold { color: var(--color-gold); }
+  .width-full { width: 100%; }
+  .hidden { display: none !important; }
+  .no-underline { text-decoration: none; }
+}

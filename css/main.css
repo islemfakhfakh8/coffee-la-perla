@@ -1,0 +1,9 @@
+/* Point d'entrée CSS : l'ordre des couches définit la priorité des règles. */
+@layer reset, tokens, base, layout, components, utilities;
+
+@import url("reset.css") layer(reset);
+@import url("tokens.css") layer(tokens);
+@import url("base.css") layer(base);
+@import url("layout.css") layer(layout);
+@import url("components/components.css") layer(components);
+@import url("utilities.css") layer(utilities);
